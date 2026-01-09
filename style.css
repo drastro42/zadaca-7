@@ -10,13 +10,14 @@ html {
 header {
     padding: 10px;
     position: sticky;
+    transform: rotate(14deg);
 }
 h1, h2, h3 {
     font-family: fantasy;
     color: rgb(108, 61, 30);
 }
 
-div p, ul, ol, form{
+div p, ul, ol{
     font-family:sans-serif;
     color: rgb(64, 35, 15);
 }
@@ -29,6 +30,12 @@ div p, ul, ol, form{
 
 a[href*="blood"] {
     color: brown;
+}
+a:hover {
+    background-color: rgb(97, 58, 38);
+    color: antiquewhite;
+    font-size: larger;
+    transition: background-color 2s;
 }
 .pravila {
     position: relative;
@@ -81,10 +88,4 @@ object {
     display: block;
     margin: auto;
 
-}
-input {
-    padding: 5px;
-    margin:5px;
-    border: 1px solid;
-    display: flex;
 }
