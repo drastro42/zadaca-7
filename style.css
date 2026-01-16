@@ -59,14 +59,14 @@ ol > li {
     color: rgb(165, 85, 42);
 }
 
-img {
+/* img {
  width: 560px;
  margin: auto;
  margin-top: 5px;
  display: flex;
  flex-wrap: wrap;
  
-} 
+}  */
 iframe {
     margin: auto;
     display: flex;
@@ -87,5 +87,17 @@ object {
     width: 560;
     display: block;
     margin: auto;
+
+}
+.animacija {
+    position: relative;
+    animation:mjau 3s;
+    animation-direction:alternate ;
+    animation-iteration-count: infinite;
+}
+
+@keyframes mjau {
+    from{left:10%;}
+    to{left: 40%;}
 
 }
